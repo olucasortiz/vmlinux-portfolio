@@ -2,7 +2,7 @@
 
 import { fallbackPortfolioData } from "@/services/fallback-data";
 import type { DataSource, PortfolioData } from "@/types/portfolio";
-
+//configracao
 const API_BASE_URL = process.env.NEXT_PUBLIC_API_URL ?? "http://localhost:3333";
 
 async function fetchJson<T>(path: string): Promise<T> {
