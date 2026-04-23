@@ -437,14 +437,12 @@ export function PortfolioDesktop() {
               </div>
 
               {!openWindows.length ? (
-                <div className="pointer-events-none absolute bottom-6 left-6 right-6 max-w-2xl rounded-[26px] border border-white/45 bg-white/20 p-5 backdrop-blur-md">
-                  <p className="text-sm font-medium text-slate-700">
+                <div className="pointer-events-none absolute bottom-5 left-6 max-w-[520px] rounded-[18px] border border-white/45 bg-white/20 px-4 py-2 backdrop-blur-md">
+                  <p className="text-xs font-medium text-slate-700">
                     O dock abre as janelas sob demanda.
                   </p>
-                  <p className="mt-2 text-sm leading-6 text-slate-500">
-                    Explore projetos, skills, contato, certificados e a
-                    trajetoria profissional sem transformar a tela em uma pagina
-                    comum.
+                  <p className="mt-1 text-xs leading-4 text-slate-500">
+                    Explore projetos, skills, contato e certificados.
                   </p>
                 </div>
               ) : null}

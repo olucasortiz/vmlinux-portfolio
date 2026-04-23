@@ -10,7 +10,7 @@ async function start() {
   await app.register(cors, {
     origin: [
     "http://localhost:3000",
-    "https://seu-frontend.vercel.app",
+    "https://vmlinux-portfolio.vercel.app/",
     ],
   });
 
