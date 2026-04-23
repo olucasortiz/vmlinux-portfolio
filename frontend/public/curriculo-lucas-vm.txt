@@ -1,0 +1,25 @@
+Lucas V. M.
+Desenvolvedor Full Stack Junior
+
+Resumo
+Desenvolvedor full stack em formacao com foco em Node.js, TypeScript e React.
+Interesse especial em integracao frontend-backend, APIs REST, PostgreSQL e IA aplicada.
+
+Stack principal
+- Node.js
+- TypeScript
+- React
+- Next.js
+- PostgreSQL
+- Fastify
+- Tailwind CSS
+
+Projetos
+- OpsBoard: painel full stack com dashboard, API e organizacao de fluxo operacional.
+- Contact Flow API: API REST em Node.js + TypeScript com CRUD e filtros.
+- Smart Reply Assistant: demo de IA aplicada para resumo, classificacao e sugestao de resposta.
+
+Contato
+Email: contato@lucasvm.dev
+GitHub: https://github.com/seuusuario
+LinkedIn: https://www.linkedin.com/in/seuusuario
