@@ -96,7 +96,7 @@ export default function ResumePage() {
                 <a href={profile.linkedinUrl} target="_blank" rel="noreferrer">
                   LinkedIn
                 </a>
-                <a href="mailto:contato@lucasvm.dev">contato@lucasvm.dev</a>
+                <a href="mailto:contato@lucasvm.dev">lucassas@outlook.com</a>
               </div>
             </div>
           </div>

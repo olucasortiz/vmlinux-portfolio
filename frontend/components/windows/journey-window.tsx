@@ -28,7 +28,7 @@ export function JourneyWindow({ journey }: JourneyWindowProps) {
                   <p className="mt-1 text-sm font-medium text-slate-700">
                     {item.organization}
                   </p>
-                  <p className="mt-3 text-sm leading-7 text-slate-600">
+                  <p className="mt-3 whitespace-pre-line text-sm leading-7 text-slate-600">
                     {item.description}
                   </p>
                 </div>

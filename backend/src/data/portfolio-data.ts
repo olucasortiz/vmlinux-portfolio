@@ -200,6 +200,14 @@ export const journey: JourneySection[] = [
         description:
           "Ensino de lógica de programação e pensamento computacional para alunos de 6 a 14 anos, com introdução ao desenvolvimento em JavaScript. Desenvolvimento de habilidades de resolução de problemas e adaptação de conteúdo técnico para linguagem acessível.",
       },
+      {
+        id: "estagio-supervisionado",
+        title: "Desenvolvimento de Sistema (Estágio Supervisionado)",
+        organization: "Lion Fitness Academia",
+        period: "02/2026 - atual",
+        description:
+          "Desenvolvimento de sistema para gestão de academia, com foco em backend e construção de APIs REST.\nLevantamento de requisitos e documentação (ERS).\nImplementação de CRUD, regras de negócio e integração com banco de dados.\nEstruturação da aplicação seguindo boas práticas de desenvolvimento.\nTecnologias utilizadas: Java, PostgreSQL, React, Next.js, TypeScript e Docker.",
+      },
     ],
   },
 ];
